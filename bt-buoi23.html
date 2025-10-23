@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account</title>
+  <link rel="stylesheet" href="bt-buoi23.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h2>Create a new account</h2>
+    <form id="registerForm" novalidate>
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username" />
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter email address" />
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password" />
+        <span class="error-msg"></span>
+      </div>
+
+      <div class="form-group">
+        <label>Password Confirmation</label>
+        <input type="password" id="confirmPassword" placeholder="Confirm password" />
+        <span class="error-msg"></span>
+      </div>
+
+      <button type="submit" class="btn-submit">Create account</button>
+    </form>
+  </div>
+
+  <script src="bt-buoi23.js"></script>
+</body>
+</html>
